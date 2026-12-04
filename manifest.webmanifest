@@ -1,0 +1,13 @@
+{
+  "name": "GEOSPHERE — образовательный атлас",
+  "short_name": "GEOSPHERE",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#07131d",
+  "theme_color": "#07131d",
+  "icons": [
+    {"src":"assets/coat-of-arms-russia.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}

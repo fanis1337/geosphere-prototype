@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Образовательный атлас, редактор карт и интерактивные лекции">
+  <title>GEOSPHERE</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css?v=20">
+</head>
+<body>
+  <main class="presentation-shell" id="presentation" aria-label="Интерактивная презентация">
+    <section class="intro-screen" id="intro-screen" aria-label="Загрузочный экран">
+      <div class="intro-grid"></div>
+      <div class="intro-scan"></div>
+      <div class="intro-emblems">
+        <figure class="state-emblem">
+          <img src="assets/coat-of-arms-russia.svg" alt="Государственный герб Российской Федерации">
+        </figure>
+        <span class="intro-divider"></span>
+        <figure class="rudn-emblem">
+          <img src="assets/rudn-logo.png" alt="Знак Российского университета дружбы народов">
+          <figcaption>Российский университет дружбы народов имени Патриса Лумумбы</figcaption>
+        </figure>
+      </div>
+      <div class="intro-quote" aria-live="polite">
+        <blockquote id="intro-quote-text"></blockquote>
+        <cite id="intro-quote-source"></cite>
+      </div>
+      <h1 id="platform-name"></h1>
+      <nav class="intro-actions" aria-label="Главное меню"></nav>
+    </section>
+    <div class="map-stage" id="map-stage" aria-hidden="true"></div>
+    <div class="map-vignette"></div>
+    <div class="map-noise"></div>
+
+    <header class="topbar">
+      <div class="brand" aria-label="РУДН">
+        <span class="brand-mark">РУДН</span>
+        <span class="brand-rule"></span>
+        <span class="brand-context">Национальная безопасность</span>
+      </div>
+      <div class="slide-index" aria-live="polite">
+        <span id="current-number">01</span><span class="index-separator">/</span><span id="total-number">05</span>
+      </div>
+    </header>
+
+    <section class="slide-layer" id="slide-layer" aria-live="polite"></section>
+
+    <aside class="legend" id="legend" aria-label="Условные обозначения">
+      <span><i class="legend-swatch risk"></i>Военные риски</span>
+      <span><i class="legend-swatch economic"></i>Экономические</span>
+      <span><i class="legend-swatch political"></i>Политические</span>
+      <span><i class="legend-swatch cyber"></i>Технологические</span>
+    </aside>
+
+    <aside class="atlas-panel" id="atlas-panel" aria-label="Слои образовательного атласа" hidden>
+      <header><span>Атлас России</span><small id="atlas-result-count">0 объектов</small></header>
+      <label class="atlas-search"><span>Поиск</span><input id="atlas-search" type="search" placeholder="Объект или тема"></label>
+      <fieldset><legend>Слои</legend><div id="atlas-layer-list"></div></fieldset>
+      <section class="atlas-time"><header><span>Историческая шкала</span><b id="atlas-time-value">2026</b></header><input id="atlas-time" type="range" min="1949" max="2026" value="2026"><button id="atlas-time-play" type="button">Пуск</button></section>
+      <p class="atlas-note">Военные объекты не включены. Геометрия обзорная; подробности и источники открываются по объекту.</p>
+    </aside>
+
+    <aside class="editor-panel" id="editor-panel" aria-label="Редактор слайдов" hidden>
+      <header><div><small>Локальный режим</small><h2>Редактор</h2></div><button id="editor-close" type="button" aria-label="Закрыть редактор">×</button></header>
+      <label><span>Слайд</span><select id="editor-slide-select"></select></label>
+      <label><span>Рубрика</span><input data-slide-field="eyebrow" type="text"></label>
+      <label><span>Заголовок</span><textarea data-slide-field="title" rows="3"></textarea></label>
+      <label><span>Подзаголовок</span><textarea data-slide-field="subtitle" rows="3"></textarea></label>
+      <label><span>Подпись источника</span><textarea data-slide-field="sources" rows="3"></textarea></label>
+      <div class="editor-actions"><button id="editor-apply" type="button">Применить</button><button id="editor-reset" type="button">Восстановить слайд</button><button id="editor-export" type="button">Скачать slides.json</button></div>
+      <p id="editor-status" role="status"></p>
+    </aside>
+
+    <section id="workspace" aria-label="Инструменты карты" hidden></section>
+    <button id="home-mode" hidden>← Главное меню</button>
+    <footer class="controls">
+      <button class="control-button" id="prev-button" type="button" aria-label="Предыдущий слайд">Назад</button>
+      <div class="progress" id="progress" aria-label="Прогресс презентации"></div>
+      <button class="control-button" id="next-button" type="button" aria-label="Следующий слайд">Далее</button>
+      <button class="free-mode-button" id="free-mode-button" type="button" aria-pressed="false" title="Изучать карту без переключения слайдов мышью">Свободный режим</button>
+      <button class="atlas-button" id="atlas-button" type="button" aria-expanded="false" aria-controls="atlas-panel">Атлас</button>
+      <button class="editor-button" id="editor-button" type="button" aria-expanded="false" aria-controls="editor-panel">Редактор</button>
+      <div class="audio-control" aria-label="Управление звуком">
+        <button class="audio-button" id="audio-button" type="button" aria-pressed="false">Включить звук</button>
+        <input id="audio-volume" type="range" min="0" max="100" value="35" aria-label="Громкость">
+        <span id="audio-status" role="status" hidden></span>
+      </div>
+      <button class="fullscreen-button" id="fullscreen-button" type="button" aria-label="Полноэкранный режим">Полный экран</button>
+    </footer>
+
+    <div class="keyboard-hint">← → / пробел — следующий слайд · F — полный экран</div>
+    <div class="country-tooltip" id="country-tooltip" role="tooltip"></div>
+    <section class="country-dossier" id="country-dossier" aria-hidden="true" hidden>
+      <div class="country-dossier__panel" role="dialog" aria-modal="true" aria-labelledby="dossier-title" tabindex="-1">
+        <button class="country-dossier__close" id="dossier-close" type="button" aria-label="Закрыть досье">×</button>
+        <div class="country-dossier__content" id="dossier-content"></div>
+      </div>
+    </section>
+    <div class="loading" id="loading"><span></span><b>Загрузка карты</b><small>Проверяем локальные данные</small><button type="button" hidden>Повторить</button></div>
+  </main>
+  <script src="presentation-runtime.js?v=1" defer></script>
+  <script src="atlas-engine.js?v=1" defer></script>
+  <script src="editor-engine.js?v=1" defer></script>
+  <script src="workspace-store.js" defer></script>
+  <script src="globe.js" defer></script>
+  <script src="workspace-forms.js" defer></script>
+  <script src="platform.js" defer></script>
+  <script src="presentation.js?v=20" defer></script>
+</body>
+</html>

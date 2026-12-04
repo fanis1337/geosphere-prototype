@@ -1,0 +1,11 @@
+{
+  "name": "GEOSPHERE",
+  "idleSeconds": 60,
+  "audio": {
+    "src": "assets/audio/historical-music.mp3",
+    "title": "Historical Music",
+    "defaultVolume": 0.35,
+    "license": "Аудиофайл предоставлен пользователем"
+  },
+  "cacheVersion": "geosphere-v2"
+}

@@ -1,0 +1,32 @@
+{
+  "asOf": "2026-12-04",
+  "sources": [
+    {"id":"report-coursework","title":"Учебный доклад и библиография к презентации","organization":"РУДН","url":null,"published":"2026","accessed":"2026-12-04","license":"Учебное использование; локальный источник"},
+    {"id":"rf-security-strategy","title":"Стратегия национальной безопасности Российской Федерации","organization":"Президент России","url":"http://www.kremlin.ru/acts/bank/47046","published":"2021-07-02","accessed":"2026-12-04","license":"Официальный правовой акт"},
+    {"id":"un-charter","title":"Устав Организации Объединённых Наций","organization":"ООН","url":"https://www.un.org/ru/about-us/un-charter/full-text","published":"1945","accessed":"2026-12-04","license":"Официальный документ ООН"},
+    {"id":"nato-members","title":"NATO member countries","organization":"NATO","url":"https://www.nato.int/cps/en/natohq/topics_52044.htm","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"unsc-terrorism","title":"ISIL (Da’esh) and Al-Qaida Sanctions Committee","organization":"United Nations Security Council","url":"https://main.un.org/securitycouncil/en/sanctions/1267","published":null,"accessed":"2026-12-04","license":"Официальные материалы ООН"},
+    {"id":"eu-sanctions","title":"EU restrictive measures in response to Russia’s actions in Ukraine","organization":"Council of the European Union","url":"https://www.consilium.europa.eu/en/policies/sanctions-against-russia/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"unidir-cyber","title":"Cyber Policy Portal and cyber stability research","organization":"UNIDIR","url":"https://unidir.org/programme/security-and-technology/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"sipri-yearbook","title":"SIPRI Yearbook 2025","organization":"SIPRI","url":"https://www.sipri.org/yearbook/2025","published":"2025","accessed":"2026-12-04","license":"Библиографическое описание; материалы SIPRI"},
+    {"id":"arctic-council","title":"Arctic Council official site","organization":"Arctic Council","url":"https://arctic-council.org/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"mi5-archives","title":"MI5 history and records","organization":"MI5","url":"https://www.mi5.gov.uk/history","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"fbi-vault","title":"The Vault","organization":"Federal Bureau of Investigation","url":"https://vault.fbi.gov/","published":null,"accessed":"2026-12-04","license":"Материалы государственного архива США"},
+    {"id":"nsa-archive","title":"National Security Archive","organization":"George Washington University","url":"https://nsarchive.gwu.edu/","published":null,"accessed":"2026-12-04","license":"Библиографическое и исследовательское использование"},
+    {"id":"dvids-media","title":"DVIDS media archive","organization":"Defense Visual Information Distribution Service","url":"https://www.dvidshub.net/","published":null,"accessed":"2026-12-04","license":"Лицензия указана на локальных фотокарточках"},
+    {"id":"ne-physical","title":"Natural Earth — Physical Vectors","organization":"Natural Earth","url":"https://www.naturalearthdata.com/downloads/","published":null,"accessed":"2026-12-04","license":"Public domain"},
+    {"id":"ne-cultural","title":"Natural Earth — Cultural Vectors","organization":"Natural Earth","url":"https://www.naturalearthdata.com/downloads/","published":null,"accessed":"2026-12-04","license":"Public domain"},
+    {"id":"rosstat-vpn2020","title":"ВПН-2020. Том 1. Численность и размещение населения","organization":"Росстат","url":"https://rosstat.gov.ru/vpn/2020/Tom1_Chislennost_i_razmeshchenie_naseleniya","published":"2022","accessed":"2026-12-04","license":"Официальные статистические данные; использование с указанием источника"},
+    {"id":"osm-2026-12","title":"OpenStreetMap data","organization":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","published":null,"accessed":"2026-12-04","license":"ODbL 1.0"},
+    {"id":"rosavtodor-roads","title":"Федеральные автомобильные дороги","organization":"Росавтодор","url":"https://rosavtodor.gov.ru/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"rzd-network","title":"Железнодорожная сеть России","organization":"ОАО «РЖД»","url":"https://company.rzd.ru/ru/9349","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"kamaz-official","title":"О компании","organization":"ПАО «КАМАЗ»","url":"https://kamaz.ru/about/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"severstal-official","title":"О компании","organization":"ПАО «Северсталь»","url":"https://severstal.com/rus/about/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"rusal-official","title":"География деятельности","organization":"ОК РУСАЛ","url":"https://rusal.ru/about/geography/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"evraz-official","title":"Активы","organization":"EVRAZ","url":"https://www.evraz.com/ru/company/assets/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"uralmash-official","title":"О предприятии","organization":"Уралмашзавод","url":"https://www.uralmash.ru/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"alrosa-official","title":"Добывающие активы","organization":"АЛРОСА","url":"https://www.alrosa.ru/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"nornickel-official","title":"Активы компании","organization":"ПАО «ГМК «Норильский никель»","url":"https://www.nornickel.ru/business/assets/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"},
+    {"id":"metalloinvest-official","title":"Горно-металлургический бизнес","organization":"Металлоинвест","url":"https://www.metalloinvest.com/","published":null,"accessed":"2026-12-04","license":"Материалы официального сайта"}
+  ]
+}
